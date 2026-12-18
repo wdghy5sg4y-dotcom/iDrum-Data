@@ -19,18 +19,8 @@
       "sha256" : "6a5a1f281e471e5b1e9997558b9c2e248aa9148f7f436beb6fd6fda5e8fa42b8",
       "type" : "style",
       "version" : "1.0"
-    },
-    {
-      "description" : "Reggae Style",
-      "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/Reggae.style",
-      "fileSize" : 74399,
-      "id" : "reggae-v1",
-      "name" : "Reggae",
-      "sha256" : "aa55b1bfecd5aee19d61e05e4c8324f818106e969c0c37f474b3a1007d02885b",
-      "type" : "style",
-      "version" : "1.0"
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-18T05:26:54Z"
+  "updatedAt" : "2026-12-18T05:27:06Z"
 }
