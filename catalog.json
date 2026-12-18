@@ -21,16 +21,6 @@
       "version" : "1.0"
     },
     {
-      "description" : "Country Style",
-      "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/Country.style",
-      "fileSize" : 78133,
-      "id" : "country-v1",
-      "name" : "Country",
-      "sha256" : "84a5e290d7fbf06e4834eedb5046d958e92d3ad4c2a3aee35b171f9bd585dfd3",
-      "type" : "style",
-      "version" : "1.0"
-    },
-    {
       "description" : "Reggae Style",
       "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/Reggae.style",
       "fileSize" : 74399,
@@ -42,5 +32,5 @@
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-18T05:26:43Z"
+  "updatedAt" : "2026-12-18T05:26:54Z"
 }
