@@ -9,8 +9,18 @@
       "sha256" : "8a282913b4e16234a3d196dda3efa8eeb520c90d274e8076525cae9455da196b",
       "type" : "style",
       "version" : "1.0"
+    },
+    {
+      "description" : "Bolero vn cajon Style",
+      "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/Bolero-Vn-Cajon.style",
+      "fileSize" : 54740,
+      "id" : "bolero-vn-cajon-v1",
+      "name" : "Bolero vn cajon",
+      "sha256" : "58de22c3cefcb40b27162619a3b13c27080c1f61ee2d0bd9566b9d6404e7aa0f",
+      "type" : "style",
+      "version" : "1.0"
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-18T05:27:14Z"
+  "updatedAt" : "2026-12-23T01:50:54Z"
 }

@@ -1,0 +1,2063 @@
+{
+  "draft" : {
+    "bassPatterns" : [
+      "mainB",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "mainA",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "fillA",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "intro",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "ending",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "breakPart",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "fillB",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      }
+    ],
+    "groupName" : "Viet Nam",
+    "groupOrder" : 1,
+    "kitID" : 3,
+    "meter" : "4\/4",
+    "name" : "bolero cajon",
+    "patterns" : [
+      "mainB",
+      {
+        "bars" : 4,
+        "notes" : [
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "64D8E4DB-C464-53D0-A823-7D461B5693BA",
+            "note" : 36,
+            "tick" : 0,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "39AA7E32-4BCF-5BF5-9E95-E04125539C4C",
+            "note" : 42,
+            "tick" : 240,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "30B35885-FF92-5CC1-89FD-7B2B44876B11",
+            "note" : 42,
+            "tick" : 360,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "F9052E13-64E7-5984-8909-39D36E278864",
+            "note" : 38,
+            "tick" : 480,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "5B4CB063-C230-551A-98E0-1182C114E199",
+            "note" : 42,
+            "tick" : 480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "370F8AE2-7F8A-573F-865E-FED11CC31CFD",
+            "note" : 42,
+            "tick" : 720,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4428F56D-8D71-5EFF-B47C-E782122EAB1A",
+            "note" : 36,
+            "tick" : 840,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "30FA263D-81EC-5F7A-946A-3D01464EE5A9",
+            "note" : 36,
+            "tick" : 960,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BB390AA8-63D6-5174-B7C8-5B779CFEA478",
+            "note" : 42,
+            "tick" : 960,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "662924E1-BA77-5387-A874-F22E4C258F33",
+            "note" : 36,
+            "tick" : 1200,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8087FA33-ED39-5361-9634-D5C6A7BFFDDC",
+            "note" : 42,
+            "tick" : 1200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "1A926FEA-A3C0-5671-92B0-617ECE052759",
+            "note" : 38,
+            "tick" : 1440,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "6527F518-C9EF-5B32-9BA4-610E5E3361D1",
+            "note" : 42,
+            "tick" : 1440,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "AE434227-F710-58FB-BD4F-D99426E9B07C",
+            "note" : 42,
+            "tick" : 1560,
+            "velocity" : 44
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "0332F5BE-1E01-5213-A934-B85EB764907D",
+            "note" : 36,
+            "tick" : 1680,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "89B02501-0884-52FB-9744-67099EBDE12E",
+            "note" : 42,
+            "tick" : 1680,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "5907E296-B88C-526D-BA95-635B89EC9C2B",
+            "note" : 36,
+            "tick" : 1920,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BC3377A0-2447-532F-9F53-2D0C581873D4",
+            "note" : 42,
+            "tick" : 1920,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E3B65693-AA3C-5832-A1EC-6023E9ED1D39",
+            "note" : 42,
+            "tick" : 2160,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "9BDCB977-5234-5EDA-9736-5777FD9AAE9E",
+            "note" : 42,
+            "tick" : 2280,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "0A532049-9E65-58AD-9CF9-6FFB70212637",
+            "note" : 38,
+            "tick" : 2400,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C2701A3B-2B2C-59E0-A710-F6802B6E1789",
+            "note" : 42,
+            "tick" : 2400,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C83BFDD5-0EF9-5E03-8B11-4189E1F32E31",
+            "note" : 42,
+            "tick" : 2640,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D352E795-779A-5E7D-AF85-9B9D71F9CF94",
+            "note" : 36,
+            "tick" : 2760,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8A0E2507-B14A-5488-9424-285A97A4F6C8",
+            "note" : 36,
+            "tick" : 2880,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E3E331BF-6C72-597C-A241-BACBBBC51B15",
+            "note" : 42,
+            "tick" : 2880,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "902792FE-8FBF-5F74-AC7D-E3361D5AA0AB",
+            "note" : 36,
+            "tick" : 3120,
+            "velocity" : 90
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "865FBDEB-014A-5704-AECE-023661B663BC",
+            "note" : 42,
+            "tick" : 3120,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A4E921D5-5628-520A-9C45-F472DE3758A1",
+            "note" : 42,
+            "tick" : 3240,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "906734EA-221A-5D6D-9C31-82127E999A15",
+            "note" : 38,
+            "tick" : 3360,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "CCF52C87-CF37-50BD-892C-DCF10E4512B7",
+            "note" : 42,
+            "tick" : 3360,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D1AEBF53-FE00-5B0E-976A-935D05CE3A9C",
+            "note" : 36,
+            "tick" : 3480,
+            "velocity" : 90
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4C9D414F-D103-58A4-B020-5AC1E4975276",
+            "note" : 36,
+            "tick" : 3600,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "AF8DD89B-3034-5885-81A5-D79955AA6B69",
+            "note" : 46,
+            "tick" : 3600,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "F737F881-56A0-59B3-A608-7803813C6A7A",
+            "note" : 36,
+            "tick" : 3840,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "2C6C60D3-3811-55A0-B95F-8C214536DDED",
+            "note" : 42,
+            "tick" : 4080,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "175353D4-4BA1-5E7B-9729-AF0246EFD590",
+            "note" : 42,
+            "tick" : 4200,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "2465EAE3-19FE-5042-9568-01A4821BFF79",
+            "note" : 38,
+            "tick" : 4320,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "32585834-AE08-54DD-8CB6-77A5C8DCD672",
+            "note" : 42,
+            "tick" : 4320,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EE2263DD-02EE-548C-ACBF-73AF204CF5AA",
+            "note" : 42,
+            "tick" : 4560,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8A8A603B-C59E-5DF0-B02C-60477D65C8A4",
+            "note" : 36,
+            "tick" : 4680,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4993D0AF-5FAF-5F54-9098-1348A5D55A68",
+            "note" : 36,
+            "tick" : 4800,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C99C0D00-2650-5099-8763-38554772CC84",
+            "note" : 42,
+            "tick" : 4800,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D10F3C52-9548-5DAC-AEB1-F6916B62F70E",
+            "note" : 36,
+            "tick" : 5040,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "560C7CF7-4227-5D09-8CA6-57ACD062AAD3",
+            "note" : 42,
+            "tick" : 5040,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "FF0A11E1-B15F-5EBA-B66D-81186825C3EF",
+            "note" : 38,
+            "tick" : 5280,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "13187372-6951-5D15-A74F-FEA5896A7B79",
+            "note" : 42,
+            "tick" : 5280,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "FC45E7E6-CFE1-538C-9AED-78877903BDFF",
+            "note" : 42,
+            "tick" : 5400,
+            "velocity" : 44
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C335718F-6F98-5A83-B84D-33B7BE6098E9",
+            "note" : 36,
+            "tick" : 5520,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D751854B-9B8D-5C32-ADF0-18EF41EBCD71",
+            "note" : 42,
+            "tick" : 5520,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "B4C2E522-7BD3-564C-8F94-1D29D408F220",
+            "note" : 36,
+            "tick" : 5760,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A79E76BB-7568-543F-B676-676BB90D42D2",
+            "note" : 42,
+            "tick" : 5760,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "7C3F978E-0551-5598-AB12-8066A6C40CCC",
+            "note" : 42,
+            "tick" : 6000,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "27444175-5FC1-52F8-9A29-0F651861C6A3",
+            "note" : 42,
+            "tick" : 6120,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "6060D2F3-AD74-5401-8E9D-76BA5F80364E",
+            "note" : 38,
+            "tick" : 6240,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "AD14A88B-F52D-5339-B9D2-4A5A8AE1CB83",
+            "note" : 42,
+            "tick" : 6240,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "B3F47700-1E04-59C3-9FF1-3BF27184A40C",
+            "note" : 42,
+            "tick" : 6480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "AE351AA3-E758-5077-AE4F-DAE81C46BA51",
+            "note" : 36,
+            "tick" : 6600,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EEAFF20A-FF33-52BE-BD53-7FCBC3E1D933",
+            "note" : 36,
+            "tick" : 6720,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "B4A22535-C8C2-5141-9350-3D5F293A0DF2",
+            "note" : 42,
+            "tick" : 6720,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BAE0AEC3-2316-51BB-9C8F-6FCEF26858E9",
+            "note" : 36,
+            "tick" : 6960,
+            "velocity" : 90
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "127CB8B9-D2B4-5001-B5AB-58579DBAD686",
+            "note" : 42,
+            "tick" : 6960,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "485EE8E1-FFD5-537F-8371-8AB3F5866587",
+            "note" : 42,
+            "tick" : 7080,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "6B002530-54C4-5C4B-A193-50333E8E1F89",
+            "note" : 38,
+            "tick" : 7200,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "047DDE28-EA0A-5CA2-B94E-7494D7DA88CF",
+            "note" : 42,
+            "tick" : 7200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "9512AB17-5465-5A53-BE77-DA07A9F47A02",
+            "note" : 36,
+            "tick" : 7320,
+            "velocity" : 90
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8052C3EE-E124-51F7-AF4F-FA2235285A2D",
+            "note" : 36,
+            "tick" : 7440,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "B2D8A52E-8E22-5A9E-A6E0-A1C445906FF5",
+            "note" : 46,
+            "tick" : 7440,
+            "velocity" : 55
+          }
+        ],
+        "sourceName" : "editor-New_Song-Main_Loop_(Part_2)@2026-04-19+14-00-37.mid"
+      },
+      "intro",
+      {
+        "bars" : 1,
+        "notes" : [
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "7F5F9001-99BF-5764-B661-C2656B4EFF97",
+            "note" : 36,
+            "tick" : 0,
+            "velocity" : 104
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C04A72F3-3F60-55F6-B827-7A2D7AB4E935",
+            "note" : 38,
+            "tick" : 480,
+            "velocity" : 49
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C5FAA72B-6AFA-5581-A1F8-5971BCA4E98E",
+            "note" : 42,
+            "tick" : 480,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "5FD0310A-CB70-572D-8427-900B33CDCFFD",
+            "note" : 42,
+            "tick" : 720,
+            "velocity" : 47
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "FC1F60FD-96A7-51A9-855E-F2A410F56919",
+            "note" : 36,
+            "tick" : 840,
+            "velocity" : 78
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E418F17F-17CC-5FE6-9B43-1029B632AF1A",
+            "note" : 36,
+            "tick" : 960,
+            "velocity" : 88
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4315888C-BD0B-5042-A798-CB3C8369221F",
+            "note" : 42,
+            "tick" : 960,
+            "velocity" : 48
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C28D3E91-9CF6-58B1-AE99-3BA6C9C096DC",
+            "note" : 38,
+            "tick" : 1200,
+            "velocity" : 50
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E4098AC2-0711-5890-9B16-5FBC8DF3A1F0",
+            "note" : 42,
+            "tick" : 1200,
+            "velocity" : 50
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "CBDDBCF3-8275-5BF5-8456-AAF659DC8F0B",
+            "note" : 38,
+            "tick" : 1320,
+            "velocity" : 28
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D8A51960-434B-5EE3-BB70-F0E47591AA36",
+            "note" : 38,
+            "tick" : 1440,
+            "velocity" : 47
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EED99F96-7890-5DE3-BCD1-5CE78C2DCB24",
+            "note" : 42,
+            "tick" : 1440,
+            "velocity" : 52
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8925E6DF-E86E-5691-A225-B3A2E42338F5",
+            "note" : 36,
+            "tick" : 1560,
+            "velocity" : 96
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "2AF74A6D-C810-55AE-A04B-AEB4D30BB934",
+            "note" : 42,
+            "tick" : 1560,
+            "velocity" : 47
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "7D4A8AB6-96CF-571B-959A-3D53BF6F60E0",
+            "note" : 38,
+            "tick" : 1680,
+            "velocity" : 58
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "42465DE1-E93C-5433-8FF1-1BD22A54397A",
+            "note" : 42,
+            "tick" : 1680,
+            "velocity" : 53
+          }
+        ],
+        "sourceName" : "Intro - editor-New_Song-Main_Loop_(Part_2)@2026-04-19+14-00-37.mid"
+      },
+      "fillA",
+      {
+        "bars" : 2,
+        "notes" : [
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C73E78C6-E8F0-589C-8CA6-487E8DABB617",
+            "note" : 36,
+            "tick" : 0,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "5B8E060C-3B93-5E2F-8389-9481449AA3C1",
+            "note" : 42,
+            "tick" : 120,
+            "velocity" : 35
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "45D13127-585B-5B5B-80AD-38E7920ABEFB",
+            "note" : 42,
+            "tick" : 240,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "95EF05EA-2B5E-584F-9C17-5A214510DFAF",
+            "note" : 42,
+            "tick" : 360,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A9D34EA0-7EA1-5120-8A2D-4FC64A5D5781",
+            "note" : 38,
+            "tick" : 480,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "82E5CF68-C78F-5996-B788-17BA0C99AB0F",
+            "note" : 42,
+            "tick" : 480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "6EF0F578-F6B3-5062-916C-F9E62C8A4675",
+            "note" : 36,
+            "tick" : 720,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "6BC5EE4D-DA5B-5279-ABFA-6C212B3FEF5A",
+            "note" : 42,
+            "tick" : 720,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "3DBA3817-31BF-5A08-BFCA-3D963F6B9DC6",
+            "note" : 36,
+            "tick" : 960,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "6CF6653C-7546-5B39-B9A2-51CF2CEBFDD1",
+            "note" : 42,
+            "tick" : 960,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "0CD6D523-75C6-556F-9144-EB9B6E0B3600",
+            "note" : 38,
+            "tick" : 1200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "2A08B88C-999A-5F03-BE1E-849AA1EF42EE",
+            "note" : 42,
+            "tick" : 1200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4802EA92-D51F-5D91-91E0-7D56BA07E511",
+            "note" : 38,
+            "tick" : 1320,
+            "velocity" : 30
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "1F9D0428-3C0F-52FE-B333-C497F2E8E48F",
+            "note" : 38,
+            "tick" : 1440,
+            "velocity" : 50
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "7104E9F1-2AD7-5E7C-A63A-33534B2D97DF",
+            "note" : 42,
+            "tick" : 1440,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "9E6802CF-4CCC-5CD9-B7EB-C103A73B11FB",
+            "note" : 38,
+            "tick" : 1560,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "CCF94595-491C-5D14-ABAD-7250F99065F7",
+            "note" : 38,
+            "tick" : 1680,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "9369EF7E-418F-5C5D-82F0-E95C17FBCCCA",
+            "note" : 42,
+            "tick" : 1680,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 160,
+            "id" : "B12387E7-A2E9-4EEB-B01E-3EFAFF357353",
+            "note" : 49,
+            "tick" : 1920,
+            "velocity" : 70
+          }
+        ],
+        "sourceName" : "editor-New_Song-Fill_1_(Part_1)@2026-04-19+13-43-34.mid"
+      },
+      "breakPart",
+      {
+        "bars" : 1,
+        "notes" : [
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BDBD1F89-AB50-5CF2-89BA-FCE783705C18",
+            "note" : 36,
+            "tick" : 0,
+            "velocity" : 108
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E155D6CB-1713-5AFE-809F-276C80322CA3",
+            "note" : 42,
+            "tick" : 0,
+            "velocity" : 63
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4D5CD409-7531-5A63-B4D9-17742BF877AF",
+            "note" : 49,
+            "tick" : 0,
+            "velocity" : 78
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E2B07F50-B298-5FA7-B8B1-5A2EC01A1301",
+            "note" : 36,
+            "tick" : 720,
+            "velocity" : 102
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C53CBA69-EA0A-5C24-AE9C-D896CB46ABE4",
+            "note" : 42,
+            "tick" : 720,
+            "velocity" : 57
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "35214A0E-FE4F-5D9F-9594-34F15E24DD8B",
+            "note" : 48,
+            "tick" : 720,
+            "velocity" : 82
+          }
+        ],
+        "sourceName" : "Break - stop time.mid"
+      },
+      "fillB",
+      {
+        "bars" : 2,
+        "notes" : [
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "02E0BFD2-FCB5-5762-9473-666091457684",
+            "note" : 36,
+            "tick" : 0,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "73E833BC-DDE3-5E57-B32F-3C96A580D0D4",
+            "note" : 42,
+            "tick" : 120,
+            "velocity" : 35
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D864EC25-0BA0-52BC-B355-63078B6797A6",
+            "note" : 42,
+            "tick" : 240,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "892D6B55-30F8-5DA8-93F0-B3B8A0A4AF46",
+            "note" : 42,
+            "tick" : 360,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "3F1E4291-1654-596B-BFAA-AD275F3A97A1",
+            "note" : 38,
+            "tick" : 480,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "88C25F62-4DBB-5F1B-BE18-129A91726A22",
+            "note" : 42,
+            "tick" : 480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BC76D888-E7DE-5491-A748-4B75DA733344",
+            "note" : 42,
+            "tick" : 720,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "FBA9A6AE-FB91-50AE-8C45-1ABA67FE4111",
+            "note" : 36,
+            "tick" : 840,
+            "velocity" : 90
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8D612E45-DA7A-5622-BD75-033C92198B78",
+            "note" : 36,
+            "tick" : 960,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "1F2F8E53-6D7E-54F0-8873-C433424C8D3B",
+            "note" : 42,
+            "tick" : 960,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "3C3CE93E-DDD0-5C1B-9BFD-173B0FEB829A",
+            "note" : 38,
+            "tick" : 1080,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "33366422-1D73-5101-B791-B35F2D0837C8",
+            "note" : 42,
+            "tick" : 1200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "9FFE1D52-7D13-56FF-A79F-A0CBC01B1EF3",
+            "note" : 36,
+            "tick" : 1320,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "ADA4D70D-8DBF-5416-B515-5D626347C9AE",
+            "note" : 38,
+            "tick" : 1440,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "777D956B-F255-502D-B502-9ABE8E8F5EDE",
+            "note" : 42,
+            "tick" : 1440,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "B5D0B18A-8114-5C2F-ACA4-4A98E06F4CB8",
+            "note" : 38,
+            "tick" : 1560,
+            "velocity" : 50
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E76936AA-D124-5B18-9CB0-F2BB352EDB93",
+            "note" : 38,
+            "tick" : 1680,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "118807E0-B8B4-543F-8C62-B0740D15C20C",
+            "note" : 42,
+            "tick" : 1680,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8B4C49E4-7330-5B93-B90A-B3CFE0AB7C35",
+            "note" : 38,
+            "tick" : 1800,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 60,
+            "id" : "97A92ECF-4E6C-4F58-8E0B-A50DD93F029C",
+            "note" : 49,
+            "tick" : 1920,
+            "velocity" : 70
+          }
+        ],
+        "sourceName" : "editor-New_Song-Main_Loop_(Part_2)@2026-04-19+14-00-37.mid"
+      },
+      "mainA",
+      {
+        "bars" : 4,
+        "notes" : [
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "340731E3-CBCB-588B-80A7-874BB07EC9B3",
+            "note" : 36,
+            "tick" : 0,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8683C6D6-6890-528C-9BEF-000E752AF095",
+            "note" : 42,
+            "tick" : 0,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A043BDE2-03C6-51F2-8DBB-99D119068262",
+            "note" : 38,
+            "tick" : 240,
+            "velocity" : 15
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BCDD4E64-8383-59BC-B8B1-2D94FFF7C3CC",
+            "note" : 42,
+            "tick" : 240,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "48F6236F-A550-5FF3-9955-1792208F5ADE",
+            "note" : 38,
+            "tick" : 300,
+            "velocity" : 20
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "04905604-96DB-512D-BF5F-368B984DFFE5",
+            "note" : 38,
+            "tick" : 360,
+            "velocity" : 22
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "2BBECADA-2246-5697-91F3-8DF49BA960C3",
+            "note" : 42,
+            "tick" : 360,
+            "velocity" : 50
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BC4EEF78-4EB0-506E-A88F-36724ADD1E2A",
+            "note" : 38,
+            "tick" : 420,
+            "velocity" : 25
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "17329AD8-0C7F-5499-B0EA-FBD6EA110736",
+            "note" : 38,
+            "tick" : 480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "17D481BE-BDC5-5818-B84C-B575841E8686",
+            "note" : 42,
+            "tick" : 480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "ADE94DF0-A187-5534-AC2C-C6B81E11AF7C",
+            "note" : 36,
+            "tick" : 720,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "45F5D921-6E17-5CD6-B76B-206144058A77",
+            "note" : 42,
+            "tick" : 720,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A7C66D02-737F-5F4D-A491-ACB0F90259D7",
+            "note" : 48,
+            "tick" : 720,
+            "velocity" : 80
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "64887AF2-975E-5BD0-8691-90BE1AA39E29",
+            "note" : 36,
+            "tick" : 960,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "FBA87A63-62BD-57BD-AFBA-CDBFF4EFAFF9",
+            "note" : 42,
+            "tick" : 960,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "0F4CD84C-BF62-5F17-989E-4C9CA38E8372",
+            "note" : 42,
+            "tick" : 1080,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4668E089-F631-513F-8845-F3B649D77088",
+            "note" : 38,
+            "tick" : 1200,
+            "velocity" : 30
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "210337E1-3B38-5598-8170-0F792577EBF4",
+            "note" : 42,
+            "tick" : 1200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BEFF75C3-F150-5979-8107-087B663D1E63",
+            "note" : 38,
+            "tick" : 1440,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "DAB6F8C0-ADDA-5107-A200-67129D5A6D0A",
+            "note" : 42,
+            "tick" : 1440,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C94F9FF6-DF9F-5950-B996-A56CE3252891",
+            "note" : 42,
+            "tick" : 1560,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "6AF5808E-E258-5B83-9F70-1F01107F67EE",
+            "note" : 42,
+            "tick" : 1680,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "0E0734BF-EB03-5F4F-A243-77BF7DF16428",
+            "note" : 36,
+            "tick" : 1920,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "82CE7D38-CA20-5D5B-8E62-7BF84BF489FA",
+            "note" : 42,
+            "tick" : 1920,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "B9FF7829-459A-598F-9F5E-8C6EBB3413C3",
+            "note" : 38,
+            "tick" : 2160,
+            "velocity" : 15
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "B35C8FB5-7E73-525C-90FA-8CAAF09FFD25",
+            "note" : 42,
+            "tick" : 2160,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "CE64279A-F9D4-5DA8-97EB-B73C6A3C5DFF",
+            "note" : 38,
+            "tick" : 2220,
+            "velocity" : 20
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "27DE0A88-270B-5410-B2F0-141B67581B25",
+            "note" : 38,
+            "tick" : 2280,
+            "velocity" : 22
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BF169253-6328-5495-B98E-845B67973B28",
+            "note" : 42,
+            "tick" : 2280,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8515E38B-DFBA-503C-B3CC-3216FB11CEEB",
+            "note" : 38,
+            "tick" : 2340,
+            "velocity" : 25
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "35546418-7189-512D-ADEC-D7E6FE8C8C66",
+            "note" : 38,
+            "tick" : 2400,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "0C61651D-B448-5BB2-9BE7-3303086896CF",
+            "note" : 42,
+            "tick" : 2400,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "37893BAB-70C5-5170-B667-51F40DE925D6",
+            "note" : 36,
+            "tick" : 2640,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D0154EB4-C694-5B2E-A421-0B298E470EA7",
+            "note" : 42,
+            "tick" : 2640,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D6B9D4F5-4BEE-5417-A4AC-7E596DD9E3A6",
+            "note" : 36,
+            "tick" : 2880,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "74A7231B-9224-55EC-81CC-2C002F46D8E6",
+            "note" : 42,
+            "tick" : 2880,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "3F02A4CF-54F9-5E02-A5BF-3C6F2C62F8D7",
+            "note" : 38,
+            "tick" : 3120,
+            "velocity" : 30
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "DCC8F2F3-2FE4-5D26-A02E-EB8BC240E3F8",
+            "note" : 42,
+            "tick" : 3120,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "7C42E71C-CAB1-585A-9740-AD975CDE2018",
+            "note" : 38,
+            "tick" : 3360,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8EB8B43F-9991-58D0-96A7-6646A842A019",
+            "note" : 42,
+            "tick" : 3360,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D356977C-C6D2-5D5C-AA7C-F9CC82ABCD05",
+            "note" : 38,
+            "tick" : 3480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "6530D03A-3B6D-56A2-8D40-67A4C5FCD706",
+            "note" : 42,
+            "tick" : 3600,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E7FEF6F8-CAA8-5112-BE94-8BF31CEC47A6",
+            "note" : 36,
+            "tick" : 3840,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "1B8706A4-5D74-5C36-B096-7E095D89E8FF",
+            "note" : 42,
+            "tick" : 3840,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "FA138FF3-81C1-5090-9659-04DCA766E2FC",
+            "note" : 38,
+            "tick" : 4080,
+            "velocity" : 15
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4F43A997-B02C-5670-9E79-2F5672ACABE8",
+            "note" : 42,
+            "tick" : 4080,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C11E4EE4-8DC0-505A-AA2E-58E333507877",
+            "note" : 38,
+            "tick" : 4140,
+            "velocity" : 20
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "432F18E7-A076-5A42-8A70-C2EBD3C1D455",
+            "note" : 38,
+            "tick" : 4200,
+            "velocity" : 22
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "022DED4F-8AF2-5AE0-8F7B-55F18B26451C",
+            "note" : 42,
+            "tick" : 4200,
+            "velocity" : 50
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "3F5A0AC5-D580-5C53-9328-F4F821CC6523",
+            "note" : 38,
+            "tick" : 4260,
+            "velocity" : 25
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "57D09B72-2ED9-57DD-942F-17464572D7C1",
+            "note" : 42,
+            "tick" : 4320,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "299CCF95-C91E-5B1B-90AF-E7CD1BEF06E4",
+            "note" : 36,
+            "tick" : 4560,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "F57B1F3E-7449-50F9-8E28-4BB75EF9AED6",
+            "note" : 42,
+            "tick" : 4560,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "3CDAF75E-2D62-5779-8A40-C73D93AE959B",
+            "note" : 48,
+            "tick" : 4560,
+            "velocity" : 80
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C8574BE4-370F-5450-8B04-86933F38D59E",
+            "note" : 36,
+            "tick" : 4800,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EF7DA940-09CE-5E8D-9039-E7455FB6246C",
+            "note" : 42,
+            "tick" : 4800,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "162212BB-D64D-5D3E-9CE8-1644A1802100",
+            "note" : 42,
+            "tick" : 4920,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "462EED02-EA81-5328-A78C-5ACD47D20798",
+            "note" : 38,
+            "tick" : 5040,
+            "velocity" : 30
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A8B98F2B-F3DA-5872-B5CF-B1B0E1955567",
+            "note" : 42,
+            "tick" : 5040,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4D3715AF-B249-52FB-9D11-AF7E1172C354",
+            "note" : 38,
+            "tick" : 5280,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "98AB7D84-6F4B-583F-8D74-06A424715570",
+            "note" : 42,
+            "tick" : 5280,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "510DD953-042D-5A34-806C-6E8C7999CEE0",
+            "note" : 42,
+            "tick" : 5400,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D28F60EE-9EF1-5FC9-8B7F-1336986BCF29",
+            "note" : 42,
+            "tick" : 5520,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "942EF1C7-7C7A-5F5C-9715-A0B214C5BD93",
+            "note" : 36,
+            "tick" : 5760,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "02F1A026-17CE-5BC3-B530-EF6C096DF3EF",
+            "note" : 42,
+            "tick" : 5760,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E94B688E-3CA8-512D-A753-98E0E59D5661",
+            "note" : 38,
+            "tick" : 6000,
+            "velocity" : 15
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "9E987A13-3684-5DED-9C8A-2557B17461E7",
+            "note" : 42,
+            "tick" : 6000,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C055ECB8-0DCE-5FA3-9ABC-5A15661115D8",
+            "note" : 38,
+            "tick" : 6060,
+            "velocity" : 20
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "1DBB1017-AB17-5499-BFAA-70C8CC2A2C1E",
+            "note" : 38,
+            "tick" : 6120,
+            "velocity" : 22
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "10A93951-052F-5CCC-8CBE-6CF63834426A",
+            "note" : 42,
+            "tick" : 6120,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "61254C55-B4F2-50DD-866F-BBBDCD3AD0A8",
+            "note" : 38,
+            "tick" : 6180,
+            "velocity" : 25
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C3F6DDF3-FF83-5C71-A0B9-B5B1F70DBE6A",
+            "note" : 38,
+            "tick" : 6240,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EADE33E8-C157-559A-8E5E-24B51AED1CC3",
+            "note" : 42,
+            "tick" : 6240,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C42FF7E2-350E-5598-BD72-8A624CE48E75",
+            "note" : 36,
+            "tick" : 6480,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "4D8D0CAF-6689-523D-9066-138500321E4D",
+            "note" : 42,
+            "tick" : 6480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "163A0724-52AC-548C-A8B3-7E20498F6431",
+            "note" : 36,
+            "tick" : 6720,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "7DFEFB64-0177-5DFA-9C24-857EB4ABCE5D",
+            "note" : 42,
+            "tick" : 6720,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E4B6D17E-05FB-5650-9F4F-87A021F7127C",
+            "note" : 38,
+            "tick" : 6960,
+            "velocity" : 30
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "DD2EE1B8-A66E-5EBC-9F22-D56C2FC88D5E",
+            "note" : 42,
+            "tick" : 6960,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EB166403-6229-58FA-88E3-7B27D2E9AF35",
+            "note" : 38,
+            "tick" : 7200,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EF667789-A8AD-536A-817A-8C5C5BE309E0",
+            "note" : 42,
+            "tick" : 7200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "0C12566C-2A51-50C3-ABEF-45E34BE561D2",
+            "note" : 38,
+            "tick" : 7320,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "81B808AD-C239-51D3-862F-E2DC3C552D66",
+            "note" : 42,
+            "tick" : 7440,
+            "velocity" : 55
+          }
+        ],
+        "sourceName" : "editor-Bolero_cajon-Main_Loop_(Part_1)@2026-04-19+13-32-15.mid"
+      },
+      "ending",
+      {
+        "bars" : 1,
+        "notes" : [
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "5613DBE5-51E0-57C5-B517-C840FF943FE7",
+            "note" : 36,
+            "tick" : 0,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A85BE2F9-FA0C-55A3-9597-5C398959B799",
+            "note" : 42,
+            "tick" : 0,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "1D248481-E830-5343-A77F-451479AE3658",
+            "note" : 42,
+            "tick" : 120,
+            "velocity" : 35
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A604100B-0048-5156-87FC-D5C17E007A68",
+            "note" : 42,
+            "tick" : 240,
+            "velocity" : 40
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "5B303D79-40A1-5540-913E-A2960B14046E",
+            "note" : 36,
+            "tick" : 360,
+            "velocity" : 90
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "35B69429-18F3-59A4-9624-24410507998A",
+            "note" : 42,
+            "tick" : 360,
+            "velocity" : 45
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "E503E49B-307A-567F-B329-BE48B782B1C1",
+            "note" : 36,
+            "tick" : 420,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "83E67F55-111D-51C8-8DF3-E3C84DACF878",
+            "note" : 38,
+            "tick" : 480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "99A0BD3E-C4EC-54B7-8F92-EA00318E0320",
+            "note" : 42,
+            "tick" : 480,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "30B65500-F0F9-57B3-8B02-6F3233A1617A",
+            "note" : 38,
+            "tick" : 600,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8D1B1614-2867-5444-9CA7-00BC29F7BBE4",
+            "note" : 42,
+            "tick" : 720,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BB231399-8BF4-5639-AA08-7D6F7E4F62C7",
+            "note" : 36,
+            "tick" : 840,
+            "velocity" : 90
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "DD90C716-6904-5A6A-BCEB-615DEC3E7720",
+            "note" : 38,
+            "tick" : 960,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EA0581A4-5EEE-5A69-864D-E75B2BF4C32F",
+            "note" : 42,
+            "tick" : 960,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "A499AD4E-BD01-5F09-AC2D-3AD7BC3E8850",
+            "note" : 38,
+            "tick" : 1200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "DD43C984-22E2-556F-A97D-AABED6B6D5E2",
+            "note" : 42,
+            "tick" : 1200,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "BDB5E102-374F-5BE2-86DE-E1791B0C1A8D",
+            "note" : 38,
+            "tick" : 1320,
+            "velocity" : 30
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "14E5FCCE-711B-5779-86C1-7214E39AE465",
+            "note" : 38,
+            "tick" : 1440,
+            "velocity" : 50
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "EF9D1133-0ADB-5536-8D10-D454CEFE44CF",
+            "note" : 42,
+            "tick" : 1440,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "7CD39615-D6E6-5159-9AD0-8BB0EB78FF02",
+            "note" : 36,
+            "tick" : 1560,
+            "velocity" : 90
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "B009EDC3-5CAF-5436-9149-FB4E27D566A3",
+            "note" : 42,
+            "tick" : 1560,
+            "velocity" : 49
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "C3FB5674-D9CE-58B9-A2C7-0C71F70C3524",
+            "note" : 38,
+            "tick" : 1680,
+            "velocity" : 60
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "D44712DD-7C13-57E1-AE5C-F76A46E03897",
+            "note" : 42,
+            "tick" : 1680,
+            "velocity" : 55
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "190DF3C8-5970-504F-AFC4-337FD5590B47",
+            "note" : 36,
+            "tick" : 1800,
+            "velocity" : 100
+          },
+          {
+            "balance" : 0,
+            "duration" : 50,
+            "id" : "8C23ECC3-5BB3-5256-A3E3-64D8482F76B1",
+            "note" : 49,
+            "tick" : 1800,
+            "velocity" : 80
+          }
+        ],
+        "sourceName" : "editor-New_Song-Main_Loop_(Part_2)@2026-04-19+14-00-37.mid"
+      }
+    ],
+    "percussionKitID" : 2,
+    "percussionPatterns" : [
+      "mainB",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "fillB",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "intro",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "fillA",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "breakPart",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "mainA",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      },
+      "ending",
+      {
+        "bars" : 1,
+        "notes" : [
+
+        ]
+      }
+    ],
+    "songOrder" : 3,
+    "tempo" : 82
+  },
+  "format" : "iDrumStyle",
+  "version" : 1
+}
