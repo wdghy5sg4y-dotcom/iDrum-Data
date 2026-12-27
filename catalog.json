@@ -29,8 +29,18 @@
       "sha256" : "d70e4c9e4e21ac6e0c3796bf90231b89ba22fc29105f1d28ac79ac5a174a92c9",
       "type" : "style",
       "version" : "1.0"
+    },
+    {
+      "description" : "Disco Cajon Style",
+      "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/Disco-Cajon.style",
+      "fileSize" : 42289,
+      "id" : "disco-cajon-v1",
+      "name" : "Disco Cajon",
+      "sha256" : "beb88e2bd9d18340d7534f8f8b88a05550c88eb448bcaa52dc90fbeb2363c6e0",
+      "type" : "style",
+      "version" : "1.0"
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-27T05:35:56Z"
+  "updatedAt" : "2026-12-27T05:36:04Z"
 }
