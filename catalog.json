@@ -21,16 +21,6 @@
       "version" : "1.0"
     },
     {
-      "description" : "02 - Disco Cajon Style",
-      "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/02-Disco-Cajon.style",
-      "fileSize" : 43743,
-      "id" : "02-disco-cajon-v1",
-      "name" : "02 - Disco Cajon",
-      "sha256" : "77a25f322a6a38c2a5b73faf4676d0cd5a5b8d4c487095745cbbaa86bc11caaf",
-      "type" : "style",
-      "version" : "1.0"
-    },
-    {
       "description" : "Cha Cha Cha VN Style",
       "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/Cha-Cha-Cha-VN.style",
       "fileSize" : 83543,
@@ -42,5 +32,5 @@
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-27T05:08:28Z"
+  "updatedAt" : "2026-12-27T05:35:56Z"
 }
