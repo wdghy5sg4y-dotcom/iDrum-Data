@@ -39,8 +39,18 @@
       "sha256" : "5236a91acdf58dcd8e51fdae5f241cc0766355d9d0ec88e4b2915702a7494b9c",
       "type" : "style",
       "version" : "1.0"
+    },
+    {
+      "description" : "Ballad R&B Style",
+      "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/Ballad-R-B.style",
+      "fileSize" : 85476,
+      "id" : "ballad-r-b-v1",
+      "name" : "Ballad R&B",
+      "sha256" : "2d55f196fed4b1963448f84791a9c47a8d1f8d365877b77253f1d002a60524d0",
+      "type" : "style",
+      "version" : "1.0"
     }
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-27T05:45:34Z"
+  "updatedAt" : "2026-12-27T08:59:16Z"
 }
