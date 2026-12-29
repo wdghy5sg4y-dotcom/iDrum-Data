@@ -1,16 +1,7 @@
 {
   "packages" : [
-    {
-      "description" : "Pop Ballad Style · 4/4 · 75 BPM",
-      "downloadURL" : "https://raw.githubusercontent.com/wdghy5sg4y-dotcom/iDrum-Data/main/Hotel.style",
-      "fileSize" : 60066,
-      "id" : "hotel-pop-ballad-v1",
-      "name" : "Hotel",
-      "sha256" : "8a282913b4e16234a3d196dda3efa8eeb520c90d274e8076525cae9455da196b",
-      "type" : "style",
-      "version" : "1.0"
-    }
+
   ],
   "schemaVersion" : 1,
-  "updatedAt" : "2026-12-29T09:31:25Z"
+  "updatedAt" : "2026-12-29T09:31:39Z"
 }
